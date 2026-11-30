@@ -16,6 +16,12 @@
     order: 1;
 }
 
+/* Original image positioning */
+
+.before-image {
+    object-position: center 85%;
+}
+
 /* Smaller screens */
 
 @media (max-width: 900px) {
