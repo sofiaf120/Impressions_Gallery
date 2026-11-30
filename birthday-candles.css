@@ -6,13 +6,6 @@
     background-image: url("Images/candleart.jpg");
 }
 
-/* Two-column process layout */
-
-.process-grid {
-    grid-template-columns: repeat(2, 1fr);
-    max-width: 900px;
-}
-
 /* Smaller screens */
 
 @media (max-width: 600px) {

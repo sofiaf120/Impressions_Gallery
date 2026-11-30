@@ -98,10 +98,12 @@
             <div class="gallery">
 
                 <!-- Radio buttons for switching images -->
-                <input type="radio" name="photo" id="after" checked>
+                <input type="radio" name="photo" id="before" checked>
+                <input type="radio" name="photo" id="after">
                 <input type="radio" name="photo" id="print">
 
                 <div class="gallery-images">
+                    <img class="before-image" src="Images/candle.jpg" alt="Original birthday candles">
                     <img class="after-image" src="Images/paintedcandles.jpg" alt="Painted birthday candles">
                     <img class="print-image" src="Images/candleart.jpg" alt="Birthday candles ink impression">
                 </div>
@@ -110,6 +112,11 @@
 
                     <!-- Image captions -->
                     <div class="captions">
+                        <p class="before-caption">
+                            <strong>Original</strong>
+                            Gold spiral birthday candles
+                        </p>
+
                         <p class="after-caption">
                             <strong>Painted</strong>
                             Gold candles painted black
@@ -117,12 +124,15 @@
 
                         <p class="print-caption">
                             <strong>Print</strong>
-                            Final ink impression
+                            Birthday candles ink impression
                         </p>
                     </div>
 
                     <!-- Clickable thumbnails -->
                     <div class="thumbnails">
+                         <label for="before">
+                            <img src="Images/candle.jpg" alt="Show original candles">
+                        </label>
                         <label for="after">
                             <img src="Images/paintedcandles.jpg" alt="Show painted candles">
                         </label>
@@ -143,15 +153,22 @@
 
             <div class="process-grid">
                 <div class="process-step">
-                    <img src="Images/paintedcandles.jpg" alt="Candles painted black">
+                    <img src="Images/candle.jpg" alt="Candles painted black">
                     <span>01</span>
-                    <h3>Ink application</h3>
+                    <h3>Original object</h3>
                     <p>The twisted surfaces painted black.</p>
                 </div>
 
                 <div class="process-step">
-                    <img src="Images/candleart.jpg" alt="Final candle impression">
+                    <img src="Images/paintedcandles.jpg" alt="Final candle impression">
                     <span>02</span>
+                    <h3>Ink application</h3>
+                    <p>The spiral textures transferred onto paper.</p>
+                </div>
+
+                 <div class="process-step">
+                    <img src="Images/candleart.jpg" alt="Final candle impression">
+                    <span>03</span>
                     <h3>Final impression</h3>
                     <p>The spiral textures transferred onto paper.</p>
                 </div>
