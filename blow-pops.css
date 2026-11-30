@@ -1,0 +1,29 @@
+@import url("diet-coke.css");
+
+/* Page background */
+
+.chapter::before {
+    background-image: url("Images/lollypopart.jpg");
+}
+
+/* Reverse image & text layout */
+
+.object-section .story {
+    order: 2;
+}
+
+.object-section .gallery {
+    order: 1;
+}
+
+/* Smaller screens */
+
+@media (max-width: 900px) {
+    .object-section .story {
+        order: 1;
+    }
+
+    .object-section .gallery {
+        order: 2;
+    }
+}
