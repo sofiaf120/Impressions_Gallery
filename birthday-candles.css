@@ -3,7 +3,7 @@
 /* Page background */
 
 .chapter::before {
-    background-image: url("Images/candleart.jpg");
+    background-image: url("Images/candle.jpg");
 }
 
 /* Smaller screens */
