@@ -225,6 +225,12 @@ nav a:hover, nav .active {
     object-fit: cover;
 }
 
+/* SweeTarts image positioning */
+
+.object-card:nth-child(2) .card-image img:first-child {
+    object-position: center 78%;
+}
+
 .print-image {
     opacity: 0;
     transition: opacity 0.4s;
