@@ -102,17 +102,17 @@ nav a:hover, nav .active {
 
 .chapter h1 {
     position: relative;
-    font-size: clamp(65px, 7vw, 120px);
+    font-size: clamp(35px, 7vw, 120px);
     line-height: 1;
     margin: 45px 0 35px;
-    max-width: 85%;
+    max-width: 75%;
 }
 
 .big-number {
     position: absolute;
     right: 4%;
     bottom: 30px;
-    width: 220px;
+    width: clamp(65px, 15.5vw, 220px);
     height: auto;
     pointer-events: none;
 }
@@ -124,6 +124,7 @@ nav a:hover, nav .active {
     display: flex;
     align-items: center;
     gap: 10px;
+    width: 75%;
     max-width: 500px;
 }
 
@@ -481,12 +482,24 @@ nav a:hover, nav .active {
     }
 
     .chapter h1 {
-        font-size: 60px;
-        max-width: 100%;
+        font-size: clamp(35px, 8vw, 60px);
+        max-width: 75%;
     }
 
     .big-number {
-        display: none;
+        width: 18vw;
+        right: 5%;
+        bottom: 30px;
+    }
+
+    .progress {
+        width: 75%;
+        gap: 5px;
+    }
+
+    .progress p {
+        font-size: 10px;
+        margin-left: 5px;
     }
 
     .object-section {
