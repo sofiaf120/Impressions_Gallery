@@ -228,7 +228,7 @@ nav a:hover, nav .active {
 /* SweeTarts image positioning */
 
 .object-card:nth-child(2) .card-image img:first-child {
-    object-position: center 78%;
+    object-position: center 82%;
 }
 
 .print-image {
