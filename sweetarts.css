@@ -19,7 +19,15 @@
 /* Original image positioning */
 
 .before-image {
-    object-position: center 85%;
+    object-position: center bottom;
+}
+
+.thumbnails label[for="before"] img {
+    object-position: center bottom;
+}
+
+.process-step:first-child img {
+    object-position: center bottom;
 }
 
 /* Smaller screens */
