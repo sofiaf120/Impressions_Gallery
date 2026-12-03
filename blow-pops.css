@@ -16,6 +16,17 @@
     order: 1;
 }
 
+/* Image sizing */
+
+.before-image,
+.print-image,
+.process-step:first-child img,
+.process-step:first-child img {
+    object-fit: contain;
+    object-position: center;
+    background: white;
+}
+
 /* Smaller screens */
 
 @media (max-width: 900px) {
