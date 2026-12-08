@@ -319,3 +319,11 @@ a {
         transition: none !important;
     }
 }
+
+/* Smaller screens responsive */
+
+@media (max-width: 900px) {
+    .epcap {
+        visibility: hidden;
+    }
+}
