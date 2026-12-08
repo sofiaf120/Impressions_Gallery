@@ -20,11 +20,15 @@
 
 .before-image,
 .print-image,
-.process-step:first-child img,
-.process-step:first-child img {
+.after-image {
     object-fit: contain;
     object-position: center;
     background: white;
+}
+
+.process-step:first-child img {
+    object-fit: cover;
+    object-position: center;
 }
 
 /* Smaller screens */
