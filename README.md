@@ -1,12 +1,19 @@
 # Impressions
 
-Impressions is a website about four everyday objects: a mini Diet Coke bottle, SweeTarts, birthday candles, and Blow Pops.
+Impressions is a website about four everyday objects: a Diet Coke bottle, SweeTarts, birthday candles, and Blow Pops.
 
 Each object has its own page with photos before and after painting, along with the ink print I made. Clicking on the images opens a larger version in a new tab.
 
-I built the site in VS Code using HTML and CSS. I used Flexbox and Grid to arrange the pages, `object-fit` to resize and crop images, and opacity to fade the impression artwork behind the text. I also used media queries to adjust the layout for desktop, tablet, and mobile.
+I built the site in VS Code using HTML and CSS. I used Flexbox and Grid to arrange the pages, object-fit to resize and crop images, and opacity to fade the impression artwork behind the text. I also used media queries to adjust the layout for desktop, tablet, and mobile.
 
-I organized the CSS into separate files, with `style.css` for the main website and additional CSS files for individual object pages.
+I organized the CSS into separate files, with
+landing.css for the landing page, collection.css
+for the collection page, and diet-coke.css as
+the shared stylesheet for the individual object pages.
+
+I used radio buttons and the CSS :checked
+pseudo-class to create interactive image galleries
+without JavaScript.
 
 # Fonts & images
 

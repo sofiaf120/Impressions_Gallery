@@ -18,9 +18,7 @@
 
 /* Image sizing */
 
-.before-image,
-.print-image,
-.after-image {
+.gallery-images img {
     object-fit: contain;
     object-position: center;
     background: white;
