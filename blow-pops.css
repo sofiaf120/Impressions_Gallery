@@ -24,11 +24,6 @@
     background: white;
 }
 
-.process-step:first-child img {
-    object-fit: cover;
-    object-position: center;
-}
-
 /* Smaller screens */
 
 @media (max-width: 900px) {
