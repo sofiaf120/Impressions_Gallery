@@ -454,7 +454,7 @@ footer {
     }
 
     .intro h1 {
-        font-size: 65px;
+        font-size: clamp(40px, 11vw, 65px);
     }
 
     .idea h2, .section-heading h2 {

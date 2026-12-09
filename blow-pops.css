@@ -19,9 +19,8 @@
 /* Image sizing */
 
 .gallery-images img {
-    object-fit: contain;
+    object-fit: cover;
     object-position: center;
-    background: white;
 }
 
 /* Smaller screens */

@@ -285,7 +285,7 @@ a {
     }
 
     .eword {
-        font-size: clamp(60px, 15vw, 115px);
+        font-size: clamp(40px, 15vw, 115px);
     }
 
     .epcap {
