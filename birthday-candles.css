@@ -5,11 +5,3 @@
 .chapter::before {
     background-image: url("Images/candleart.jpg");
 }
-
-/* Smaller screens */
-
-@media (max-width: 600px) {
-    .process-grid {
-        grid-template-columns: 1fr;
-    }
-}
